@@ -1,0 +1,10 @@
+pandoc: 3.6.3
+pkgdown: 2.2.0
+pkgdown_sha: ~
+articles:
+  mixqrgate-primer: mixqrgate-primer.html
+  mixqrgate: mixqrgate.html
+last_built: 2026-06-20T02:20Z
+urls:
+  reference: https://kvenkita.github.io/mixqrgate/reference
+  article: https://kvenkita.github.io/mixqrgate/articles
