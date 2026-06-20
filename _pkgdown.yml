@@ -1,0 +1,43 @@
+url: https://kvenkita.github.io/mixqrgate/
+
+template:
+  bootstrap: 5
+  bslib:
+    primary: "#1b6ca8"
+
+home:
+  title: Location-Varying Gating for Mixtures of Quantile Regressions
+  description: >
+    Add a concomitant, quantile-indexed mixing gate to finite mixtures of
+    quantile regressions, so latent-class membership can change across the
+    conditional distribution -- with standard errors on the gate.
+
+navbar:
+  structure:
+    left:  [intro, primer, reference, news]
+    right: [manual, search, github]
+  components:
+    primer:
+      text: Primer
+      href: articles/mixqrgate-primer.html
+    manual:
+      text: Reference manual
+      href: mixqrgate-reference-manual.pdf
+
+reference:
+- title: Model fitting
+  contents:
+  - mixqrgate
+  - mixqrgate_control
+- title: Methods
+  contents:
+  - summary.mixqrgate
+  - predict.mixqrgate
+  - plot.mixqrgate
+  - confint.mixqrgate
+- title: Simulation
+  contents:
+  - sim_gate2
+- title: Package
+  contents:
+  - mixqrgate-package
