@@ -2,6 +2,7 @@
 ^.*-reference-manual\.pdf$
 ^_pkgdown\.yml$
 ^\.git$
+^\.projecthub\.yml$
 ^reviews$
 ^cran-comments\.md$
 ^CRAN-SUBMISSION$
