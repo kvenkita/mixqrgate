@@ -21,6 +21,13 @@ mixqrgate `Imports: mixqr (>= 0.1.1)`. **mixqr is now published on CRAN**
 0 ERRORs | 0 WARNINGs | 1 NOTE.
 
 * **New submission.**
+* "Possibly misspelled words in DESCRIPTION: Furno" — *Furno* is a surname
+  (Marilena Furno, author of the location-varying-mixing method the package
+  implements), not a misspelling.
+
+R-hub (R-devel on linux, macOS x86_64, macOS arm64, and Windows) returns
+`Status: OK` on all four platforms. On win-builder (R-release and R-devel) the
+only NOTE is the one above.
 
 The package `URL`/`BugReports` (github.com/kvenkita/mixqrgate and the pkgdown
 site kvenkita.github.io/mixqrgate) are live, so the earlier invalid-URL NOTE no
